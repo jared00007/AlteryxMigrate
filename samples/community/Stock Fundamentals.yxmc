@@ -1,0 +1,1639 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2020.4">
+  <Nodes>
+    <Node ToolID="15">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Tab.Tab">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="21">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MacroOutput.MacroOutput">
+        <Position x="2227" y="488" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Name>Data</Name>
+          <Abbrev>D</Abbrev>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>D Output</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMacroOutput" />
+    </Node>
+    <Node ToolID="48">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.Union.Union">
+        <Position x="1939" y="488" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <ByName_ErrorMode>Warning</ByName_ErrorMode>
+          <ByName_OutputMode>All</ByName_OutputMode>
+          <Mode>ByName</Mode>
+          <SetOutputOrder value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_2" size="1073741823" source="JSONParse: " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="symbol" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="name" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="ipoDate" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeLow" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeHigh" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="currency" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="exchange&#xD;" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxUnion" />
+    </Node>
+    <Node ToolID="49">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Label.Label">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="50">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Link.Link">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="53">
+      <GuiSettings Plugin="AlteryxGuiToolkit.Questions.Label.Label">
+        <Position x="0" y="0" width="59" height="59" />
+      </GuiSettings>
+      <Properties>
+        <Configuration />
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="60">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.AutoField.AutoField">
+        <Position x="2131" y="488" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Fields>
+            <Field field="Field_2" selected="True" />
+            <Field field="symbol" selected="True" />
+            <Field field="name" selected="True" />
+            <Field field="ipoDate" selected="True" />
+            <Field field="priceRangeLow" selected="True" />
+            <Field field="priceRangeHigh" selected="True" />
+            <Field field="currency" selected="True" />
+            <Field field="exchange&#xD;" selected="True" />
+            <Field field="*Unknown" selected="True" />
+          </Fields>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_2" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="symbol" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="name" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="ipoDate" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeLow" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeHigh" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="currency" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="exchange&#xD;" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxAutoField" />
+    </Node>
+    <Node ToolID="61">
+      <GuiSettings Plugin="AlteryxBasePluginsGui.MultiFieldFormula.MultiFieldFormula">
+        <Position x="2023" y="488" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <FieldType>Text</FieldType>
+          <Fields orderChanged="False">
+            <Field name="Field_2" />
+            <Field name="symbol" />
+            <Field name="name" />
+            <Field name="ipoDate" />
+            <Field name="priceRangeLow" />
+            <Field name="priceRangeHigh" />
+            <Field name="currency" />
+            <Field name="exchange&#xD;" />
+            <Field name="*Unknown" />
+          </Fields>
+          <CopyOutput value="False" />
+          <Expression><![CDATA[IF [_CurrentField_]='None'
+THEN Null()
+ELSE [_CurrentField_]
+ENDIF ]]></Expression>
+          <ChangeFieldType value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText>IF [_CurrentField_]='None'
+THEN Null()
+ELSE [_CurrentField_]
+...</DefaultAnnotationText>
+          <Left value="False" />
+        </Annotation>
+        <MetaInfo connection="Output">
+          <RecordInfo>
+            <Field name="Field_2" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="symbol" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="name" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="ipoDate" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeLow" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeHigh" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="currency" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+            <Field description="TextToColumns: Parsed from DownloadData" name="exchange&#xD;" size="1073741823" source="Formula: IF [_CurrentField_]='None'&#xA;THEN Null()&#xA;ELSE [_CurrentField_]&#xA;ENDIF " type="V_WString" />
+          </RecordInfo>
+        </MetaInfo>
+      </Properties>
+      <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxMultiFieldFormula" />
+    </Node>
+    <Node ToolID="59">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="390" y="67" width="774" height="241" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>User Interface</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="16">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.DropDownListBox.DropDown">
+            <Position x="1003" y="116" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Fundamental Data Report</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="17">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+            <Position x="1003" y="218" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Update Value</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="19">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+            <Position x="835" y="224" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Update Value</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="20">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.ControlParam.ControlParam">
+            <Position x="835" y="116" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Symbol (IBM, AAPL, COKE, etc.)</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="22">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.TextBox.QuestionTextBox">
+            <Position x="691" y="116" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>API Key</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="23">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+            <Position x="691" y="224" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Update Value</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="38">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.RadioButtonGroup.RadioButtonGroup">
+            <Position x="415" y="128" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Fundamental Data Reports</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="39">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+            <Position x="504" y="199" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Update Value with Formula</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="58">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="438" y="727" width="798" height="217" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>User Interface</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="36">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+            <Position x="1075" y="836" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Update Value</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="40">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.RadioButtonGroup.RadioButtonGroup">
+            <Position x="463" y="788" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Calendars</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="41">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+            <Position x="547" y="860" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Update Value with Formula</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="42">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Questions.DropDownListBox.DropDown">
+            <Position x="979" y="776" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Calendars</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="43">
+          <GuiSettings Plugin="AlteryxGuiToolkit.Action.Action">
+            <Position x="859" y="848" width="59" height="59" />
+          </GuiSettings>
+          <Properties>
+            <Configuration />
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Update Value</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="54">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="54" y="67" width="278" height="170" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Author</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="57">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="79" y="116" width="228" height="96" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[AUTHOR: Alberto Hernandez
+
+www.linkedin.com/in/alberto-hernandez
+
+VERSION: 1.0
+DATE: 21/01/2021
+]]></Text>
+              <Font name="Arial" size="8.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor name="White" />
+              <Shape shape="0" />
+              <Justification Justification="0" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="35">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="714" y="439" width="1069" height="240" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Container 35</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="2">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+            <Position x="739" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <NumRows value="5" />
+              <Fields>
+                <Field name="Function" />
+                <Field name="Comment" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>https://www.alphavantage.co/query?function=OVERVIEW&amp;symbol=IBM&amp;apikey=demo</c>
+                  <c>Company Overview</c>
+                </r>
+                <r>
+                  <c>https://www.alphavantage.co/query?function=INCOME_STATEMENT&amp;symbol=IBM&amp;apikey=demo</c>
+                  <c>Income Statement</c>
+                </r>
+                <r>
+                  <c>https://www.alphavantage.co/query?function=BALANCE_SHEET&amp;symbol=IBM&amp;apikey=demo</c>
+                  <c>Balance Sheet</c>
+                </r>
+                <r>
+                  <c>https://www.alphavantage.co/query?function=CASH_FLOW&amp;symbol=IBM&amp;apikey=demo</c>
+                  <c>Cash Flow</c>
+                </r>
+                <r>
+                  <c>https://www.alphavantage.co/query?function=EARNINGS&amp;symbol=IBM&amp;apikey=demo</c>
+                  <c>Earnings</c>
+                </r>
+              </Data>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="82" source="TextInput:" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+        </Node>
+        <Node ToolID="3">
+          <GuiSettings Plugin="AlteryxConnectorGui.Download.Download">
+            <Position x="1123" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <URLField>Function</URLField>
+              <OutputMode>String</OutputMode>
+              <CodePage>65001</CodePage>
+              <EncodeURLs value="True" />
+              <Headers>
+                <NameValues />
+                <Fields orderChanged="False">
+                  <Field name="Function" selected="False" />
+                  <Field name="Comment" selected="False" />
+                  <Field name="*Unknown" selected="False" />
+                </Fields>
+              </Headers>
+              <Payload>
+                <HTTPAction>GET</HTTPAction>
+                <QueryStringBodyMode>Compose</QueryStringBodyMode>
+                <ComposeNameValues />
+                <ComposeFields orderChanged="False">
+                  <Field name="Function" selected="False" />
+                  <Field name="Comment" selected="False" />
+                  <Field name="*Unknown" selected="False" />
+                </ComposeFields>
+              </Payload>
+              <UserName />
+              <Password />
+              <numConnections>2</numConnections>
+              <Timeout>600</Timeout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+                <Field name="DownloadData" size="1073741823" source="Download" type="V_WString" />
+                <Field name="DownloadHeaders" size="2147483647" source="Download" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxConnectorEngine.dll" EngineDllEntryPoint="AlteryxDownload" />
+        </Node>
+        <Node ToolID="5">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.JSONParse.JSONParse">
+            <Position x="1219" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <JSON_Field>DownloadData</JSON_Field>
+              <IncludeInOutput value="False" />
+              <SingleField value="True" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+                <Field name="DownloadHeaders" size="2147483647" source="Download" type="V_String" />
+                <Field name="JSON_Name" size="1073741823" source="JSONParse: " type="V_WString" />
+                <Field name="JSON_ValueString" size="1073741823" source="JSONParse: " type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJSONParse" />
+        </Node>
+        <Node ToolID="6">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="931" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="Replace([Function], 'IBM', 'CODE')" field="Function" size="500" type="V_String" />
+                <FormulaField expression="Replace([Function], 'demo', 'APIkey')" field="Function" size="500" type="V_String" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Function = Replace([Function], 'IBM', 'CODE')
+Function = Replace([Function], 'de...</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="7">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1027" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>Contains</Operator>
+                <Field>Comment</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2021-01-21 17:12:19</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <StartDate>2021-01-21 17:12:19</StartDate>
+                  <EndDate>2021-01-21 17:12:19</EndDate>
+                  <Operand>Income Statement</Operand>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Contains([Comment],"Income Statement")</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="True">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="False">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="8">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1315" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="Replace([JSON_Name], '.', ' ')" field="JSON_Name" size="1073741823" type="V_WString" />
+                <FormulaField expression="TitleCase([JSON_Name])" field="JSON_Name" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[JSON_Name = Replace([JSON_Name], '.', ' ')
+JSON_Name = TitleCase([JSON_Name])
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+                <Field name="DownloadHeaders" size="2147483647" source="Download" type="V_String" />
+                <Field name="JSON_Name" size="1073741823" source="Formula: TitleCase([JSON_Name])" type="V_WString" />
+                <Field name="JSON_ValueString" size="1073741823" source="JSONParse: " type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="9">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.CrossTab.CrossTab">
+            <Position x="1603" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <GroupFields />
+              <HeaderField field="JSON_Name" />
+              <DataField field="JSON_ValueString" />
+              <Methods>
+                <Method method="First" />
+                <Separator>,</Separator>
+                <FieldSize value="2048" />
+              </Methods>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="00001_" size="1073741823" source="JSONParse: " type="V_WString" />
+              </RecordInfo>
+              <SortInfo>
+              </SortInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxCrossTab" />
+        </Node>
+        <Node ToolID="12">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.RecordID.RecordID">
+            <Position x="1411" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FieldName>RecordID</FieldName>
+              <StartValue>1</StartValue>
+              <FieldType size="5">String</FieldType>
+              <FieldSize>5</FieldSize>
+              <Position>0</Position>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="RecordID" size="5" source="RecordID: Starting Value=1" type="String" />
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+                <Field name="DownloadHeaders" size="2147483647" source="Download" type="V_String" />
+                <Field name="JSON_Name" size="1073741823" source="Formula: TitleCase([JSON_Name])" type="V_WString" />
+                <Field name="JSON_ValueString" size="1073741823" source="JSONParse: " type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxRecordID" />
+        </Node>
+        <Node ToolID="13">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1507" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="[RecordID]+'_'+[JSON_Name]" field="JSON_Name" size="1073741823" type="V_WString" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[JSON_Name = [RecordID]+'_'+[JSON_Name]
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="RecordID" size="5" source="RecordID: Starting Value=1" type="String" />
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+                <Field name="DownloadHeaders" size="2147483647" source="Download" type="V_String" />
+                <Field name="JSON_Name" size="1073741823" source="Formula: [RecordID]+'_'+[JSON_Name]" type="V_WString" />
+                <Field name="JSON_ValueString" size="1073741823" source="JSONParse: " type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="14">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicRename.DynamicRename">
+            <Position x="1699" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <RenameMode>Formula</RenameMode>
+              <Fields orderChanged="False">
+                <Field name="00001_" />
+                <Field name="*Unknown" />
+              </Fields>
+              <Expression>REGEX_Replace([_CurrentField_], '\d\d\d\d\d_', '')</Expression>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Field_2" size="1073741823" source="JSONParse: " type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicRename" />
+        </Node>
+        <Node ToolID="51">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="835" y="488" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Function" selected="True" size="500" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="TextInput:" type="V_String" />
+                <Field name="Comment" size="16" source="TextInput:" type="String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="37">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="834" y="991" width="973" height="195" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Container 37</Caption>
+          <Style TextColor="#314c4a" FillColor="#ecf2f2" BorderColor="#314c4a" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="24">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+            <Position x="859" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <NumRows value="2" />
+              <Fields>
+                <Field name="Function" />
+                <Field name="Comment" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>https://www.alphavantage.co/query?function=EARNINGS_CALENDAR&amp;horizon=12month&amp;apikey=demo</c>
+                  <c>Earning Calendar Next 12M</c>
+                </r>
+                <r>
+                  <c>https://www.alphavantage.co/query?function=IPO_CALENDAR&amp;apikey=demo</c>
+                  <c>IPO Calendar</c>
+                </r>
+              </Data>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="88" source="TextInput:" type="V_String" />
+                <Field name="Comment" size="25" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+        </Node>
+        <Node ToolID="25">
+          <GuiSettings Plugin="AlteryxConnectorGui.Download.Download">
+            <Position x="1243" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <URLField>Function</URLField>
+              <OutputMode>String</OutputMode>
+              <CodePage>65001</CodePage>
+              <EncodeURLs value="True" />
+              <Headers>
+                <NameValues />
+                <Fields orderChanged="False">
+                  <Field name="Function" selected="False" />
+                  <Field name="Comment" selected="False" />
+                  <Field name="*Unknown" selected="False" />
+                </Fields>
+              </Headers>
+              <Payload>
+                <HTTPAction>GET</HTTPAction>
+                <QueryStringBodyMode>Compose</QueryStringBodyMode>
+                <ComposeNameValues />
+                <ComposeFields orderChanged="False">
+                  <Field name="Function" selected="False" />
+                  <Field name="Comment" selected="False" />
+                  <Field name="*Unknown" selected="False" />
+                </ComposeFields>
+              </Payload>
+              <UserName />
+              <Password />
+              <numConnections>2</numConnections>
+              <Timeout>600</Timeout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="25" source="TextInput:" type="V_String" />
+                <Field name="DownloadData" size="1073741823" source="Download" type="V_WString" />
+                <Field name="DownloadHeaders" size="2147483647" source="Download" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxConnectorEngine.dll" EngineDllEntryPoint="AlteryxDownload" />
+        </Node>
+        <Node ToolID="27">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="1051" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="Replace([Function], 'demo', 'APIkey')" field="Function" size="500" type="V_String" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText><![CDATA[Function = Replace([Function], 'demo', 'APIkey')
+]]></DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="25" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="28">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Filter.Filter">
+            <Position x="1147" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Simple</Mode>
+              <Simple>
+                <Operator>Contains</Operator>
+                <Field>Comment</Field>
+                <Operands>
+                  <IgnoreTimeInDateTime>True</IgnoreTimeInDateTime>
+                  <DateType>fixed</DateType>
+                  <PeriodDate>2021-01-21 16:28:11</PeriodDate>
+                  <PeriodType>
+                  </PeriodType>
+                  <PeriodCount>0</PeriodCount>
+                  <Operand>IPO Calendar</Operand>
+                  <StartDate>2021-01-21 16:28:11</StartDate>
+                  <EndDate>2021-01-21 16:28:11</EndDate>
+                </Operands>
+              </Simple>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText>Contains([Comment],"IPO Calendar")</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="True">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="25" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+            <MetaInfo connection="False">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="25" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFilter" />
+        </Node>
+        <Node ToolID="33">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicRename.DynamicRename">
+            <Position x="1627" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <RenameMode>FirstRow</RenameMode>
+              <Fields orderChanged="False">
+                <Field name="DownloadData1" />
+                <Field name="DownloadData2" />
+                <Field name="DownloadData3" />
+                <Field name="DownloadData4" />
+                <Field name="DownloadData5" />
+                <Field name="DownloadData6" />
+                <Field name="DownloadData7" />
+                <Field name="DownloadData8" />
+                <Field name="DownloadData9" />
+                <Field name="DownloadData10" />
+                <Field name="*Unknown" />
+              </Fields>
+              <Expression />
+              <FirstRow>
+                <OnError>Warn</OnError>
+              </FirstRow>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field description="TextToColumns: Parsed from DownloadData" name="symbol" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="name" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="ipoDate" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeLow" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeHigh" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="currency" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="exchange&#xD;" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="Field_11" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="Field_11_2" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="Field_11_3" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicRename" />
+        </Node>
+        <Node ToolID="44">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextToColumns.TextToColumns">
+            <Position x="1339" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Field>DownloadData</Field>
+              <Delimeters value="\n" />
+              <NumFields value="1" />
+              <Flags value="0" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="25" source="TextInput:" type="V_String" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field name="DownloadHeaders" size="2147483647" source="Download" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextToColumns" />
+        </Node>
+        <Node ToolID="45">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextToColumns.TextToColumns">
+            <Position x="1435" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Field>DownloadData</Field>
+              <ErrorHandling>Last</ErrorHandling>
+              <RootName>DownloadData</RootName>
+              <Delimeters value="," />
+              <NumFields value="10" />
+              <Flags value="0" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="Formula: Replace([Function], 'demo', 'APIkey')" type="V_String" />
+                <Field name="Comment" size="25" source="TextInput:" type="V_String" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field name="DownloadHeaders" size="2147483647" source="Download" type="V_String" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData1" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData2" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData3" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData4" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData5" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData6" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData7" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData8" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData9" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData10" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextToColumns" />
+        </Node>
+        <Node ToolID="46">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="1531" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Function" selected="False" />
+                <SelectField field="Comment" selected="False" />
+                <SelectField field="DownloadData" selected="False" />
+                <SelectField field="DownloadHeaders" selected="False" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData1" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData2" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData3" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData4" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData5" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData6" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData7" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData8" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData9" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="DownloadData10" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+        <Node ToolID="47">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.DynamicSelect.DynamicSelect">
+            <Position x="1723" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Mode>Formula</Mode>
+              <Expression>!Contains([Name], 'Field')</Expression>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field description="TextToColumns: Parsed from DownloadData" name="symbol" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="name" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="ipoDate" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeLow" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="priceRangeHigh" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="currency" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+                <Field description="TextToColumns: Parsed from DownloadData" name="exchange&#xD;" size="1073741823" source="TextToColumns: Parsed from DownloadData" type="V_WString" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxDynamicSelect" />
+        </Node>
+        <Node ToolID="52">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.AlteryxSelect.AlteryxSelect">
+            <Position x="955" y="1040" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <OrderChanged value="False" />
+              <CommaDecimal value="False" />
+              <SelectFields>
+                <SelectField field="Function" selected="True" size="500" />
+                <SelectField field="*Unknown" selected="True" />
+              </SelectFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <MetaInfo connection="Output">
+              <RecordInfo>
+                <Field name="Function" size="500" source="TextInput:" type="V_String" />
+                <Field name="Comment" size="25" source="TextInput:" type="V_String" />
+              </RecordInfo>
+            </MetaInfo>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSelect" />
+        </Node>
+      </ChildNodes>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="48" Connection="Output" />
+      <Destination ToolID="61" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="60" Connection="Output" />
+      <Destination ToolID="21" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="61" Connection="Output" />
+      <Destination ToolID="60" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="16" Connection="Question" />
+      <Destination ToolID="17" Connection="Question" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="17" Connection="Action" />
+      <Destination ToolID="7" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="6" Connection="Output" />
+      <Destination ToolID="7" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="19" Connection="Action" />
+      <Destination ToolID="6" Connection="Action" />
+    </Connection>
+    <Connection name="#3">
+      <Origin ToolID="23" Connection="Action" />
+      <Destination ToolID="6" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="51" Connection="Output" />
+      <Destination ToolID="6" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="20" Connection="Question" />
+      <Destination ToolID="19" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="22" Connection="Question" />
+      <Destination ToolID="23" Connection="Question" />
+    </Connection>
+    <Connection name="#1" Wireless="True">
+      <Origin ToolID="22" Connection="Question" />
+      <Destination ToolID="43" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="38" Connection="Question" />
+      <Destination ToolID="39" Connection="Question" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="39" Connection="Action" />
+      <Destination ToolID="35" Connection="Action" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="36" Connection="Action" />
+      <Destination ToolID="28" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="27" Connection="Output" />
+      <Destination ToolID="28" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="40" Connection="Question" />
+      <Destination ToolID="41" Connection="Question" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="41" Connection="Action" />
+      <Destination ToolID="37" Connection="Action" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="42" Connection="Question" />
+      <Destination ToolID="36" Connection="Question" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="43" Connection="Action" />
+      <Destination ToolID="27" Connection="Action" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="52" Connection="Output" />
+      <Destination ToolID="27" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="2" Connection="Output" />
+      <Destination ToolID="51" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="3" Connection="Output" />
+      <Destination ToolID="5" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="5" Connection="Output" />
+      <Destination ToolID="8" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="7" Connection="True" />
+      <Destination ToolID="3" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="8" Connection="Output" />
+      <Destination ToolID="12" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="9" Connection="Output" />
+      <Destination ToolID="14" Connection="Targets" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="13" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="13" Connection="Output" />
+      <Destination ToolID="9" Connection="Input" />
+    </Connection>
+    <Connection name="#1">
+      <Origin ToolID="14" Connection="Output" />
+      <Destination ToolID="48" Connection="Input" />
+    </Connection>
+    <Connection name="#2">
+      <Origin ToolID="47" Connection="Output" />
+      <Destination ToolID="48" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="24" Connection="Output" />
+      <Destination ToolID="52" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="25" Connection="Output" />
+      <Destination ToolID="44" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="28" Connection="True" />
+      <Destination ToolID="25" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="33" Connection="Output" />
+      <Destination ToolID="47" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="44" Connection="Output" />
+      <Destination ToolID="45" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="45" Connection="Output" />
+      <Destination ToolID="46" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="46" Connection="Output" />
+      <Destination ToolID="33" Connection="Targets" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="-5" />
+    <LayoutType>Horizontal</LayoutType>
+    <Constants>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Text Box (22)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Drop Down (16)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>ControlParam.Control Parameter (20)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Radio Button (38)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Drop Down (42)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+      <Constant>
+        <Namespace>Question</Namespace>
+        <Name>Radio Button (40)</Name>
+        <Value />
+        <IsNumeric value="False" />
+      </Constant>
+    </Constants>
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>Stock Fundamentals</Name>
+      <Description>This Tool offers a set of Finance fundamental data covering key financial metrics, income statements, balance sheets, cash flow, and other fundamental data points.
+
+This tool uses Alpha Vantage API and requires an API Key that provides lifetime access.</Description>
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName>Finance</CategoryName>
+      <SearchTags>stock, market, fundamentals</SearchTags>
+      <Author>Alberto Hernandez</Author>
+      <Company>IQVIA Inc.</Company>
+      <Copyright>2021</Copyright>
+      <DescriptionLink actual="" displayed="" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+    </MetaInfo>
+    <Events>
+      <Enabled value="False" />
+    </Events>
+    <RuntimeProperties>
+      <Actions>
+        <NoCondition>
+          <Type>NoCondition</Type>
+          <Description>(Always Run)</Description>
+          <True>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="17" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="True" />
+              <ReplaceText>Income Statement</ReplaceText>
+              <Destination>7/Simple/Operands/Operand</Destination>
+            </Action>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="19" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="True" />
+              <ReplaceText>CODE</ReplaceText>
+              <Destination>6/FormulaFields/FormulaField[@field='Function']/@expression</Destination>
+            </Action>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="23" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="True" />
+              <ReplaceText>APIkey</ReplaceText>
+              <Destination>6/FormulaFields/FormulaField[2]/@expression</Destination>
+            </Action>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="36" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="False" />
+              <Destination>28</Destination>
+            </Action>
+            <Action>
+              <Type>UpdateValueFormula</Type>
+              <Description />
+              <ToolId value="39" />
+              <Expression>IF [#1] THEN "False" ELSE "True" ENDIF</Expression>
+              <Destination>35/Disabled/@value</Destination>
+              <Mode>Expression</Mode>
+            </Action>
+            <Action>
+              <Type>UpdateValueFormula</Type>
+              <Description />
+              <ToolId value="41" />
+              <Expression>IF [#1] THEN "False" ELSE "True" ENDIF</Expression>
+              <Destination>37/Disabled/@value</Destination>
+              <Mode>Expression</Mode>
+            </Action>
+            <Action>
+              <Type>UpdateValue</Type>
+              <Description />
+              <ToolId value="43" />
+              <Mode>Simple</Mode>
+              <Variable />
+              <Replace value="True" />
+              <ReplaceText>APIkey</ReplaceText>
+              <Destination>27/FormulaFields/FormulaField/@expression</Destination>
+            </Action>
+          </True>
+        </NoCondition>
+      </Actions>
+      <Questions>
+        <Question>
+          <Type>Tab</Type>
+          <Description>Questions</Description>
+          <Name>Tab (15)</Name>
+          <ToolId value="15" />
+          <Questions>
+            <Question>
+              <Type>Label</Type>
+              <Description>* This tool uses Alpha Vantage API and requires an API Key that provides lifetime access.</Description>
+              <Name>Label (49)</Name>
+              <ToolId value="49" />
+            </Question>
+            <Question>
+              <Type>Link</Type>
+              <Description>Claim your FREE API Key</Description>
+              <Name>Link (50)</Name>
+              <ToolId value="50" />
+              <LinkDest>https://www.alphavantage.co/support/#api-key</LinkDest>
+            </Question>
+            <Question>
+              <Type>TextBox</Type>
+              <Description>API Key</Description>
+              <Name>Text Box (22)</Name>
+              <ToolId value="22" />
+              <Default />
+              <Password value="True" />
+              <Multiline value="False" />
+              <Hidden value="False" />
+            </Question>
+            <Question>
+              <Type>RadioGroup</Type>
+              <Description>Fundamental Data Reports</Description>
+              <Name>Radio Button (38)</Name>
+              <ToolId value="38" />
+              <Questions>
+                <Question>
+                  <Type>ListBox</Type>
+                  <Description>Fundamental Data Report</Description>
+                  <Name>Drop Down (16)</Name>
+                  <ToolId value="16" />
+                  <Multiple value="False" />
+                  <Default />
+                  <Mode>Manual</Mode>
+                  <Manual_Values><![CDATA[Company Overview
+Income Statement
+Balance Sheet
+Cash Flow
+Earnings
+]]></Manual_Values>
+                </Question>
+                <Question>
+                  <Type>ControlParam</Type>
+                  <Description>Symbol (IBM, AAPL, COKE, etc.)</Description>
+                  <Name>Control Parameter (20)</Name>
+                  <ToolId value="20" />
+                </Question>
+              </Questions>
+              <Default value="False" />
+              <Collapsable value="False" />
+            </Question>
+            <Question>
+              <Type>RadioGroup</Type>
+              <Description>Calendars</Description>
+              <Name>Radio Button (40)</Name>
+              <ToolId value="40" />
+              <Questions>
+                <Question>
+                  <Type>ListBox</Type>
+                  <Description>Calendars</Description>
+                  <Name>Drop Down (42)</Name>
+                  <ToolId value="42" />
+                  <Multiple value="False" />
+                  <Default />
+                  <Mode>Manual</Mode>
+                  <Manual_Values><![CDATA[Earning Calendar Next 12M
+IPO Calendar
+]]></Manual_Values>
+                </Question>
+              </Questions>
+              <Default value="False" />
+              <Collapsable value="False" />
+            </Question>
+            <Question>
+              <Type>MacroOutput</Type>
+              <Description>Macro Output (21)</Description>
+              <Name>Macro Output (21)</Name>
+              <ToolId value="21" />
+            </Question>
+            <Question>
+              <Type>Label</Type>
+              <Description>*  The standard and free API call frequency is 5 calls per minute and 500 calls per day. Please visit https://www.alphavantage.co/premium/ if you would like to target a higher API call frequency.</Description>
+              <Name>Label (53)</Name>
+              <ToolId value="53" />
+            </Question>
+          </Questions>
+        </Question>
+      </Questions>
+      <ModuleType>Macro</ModuleType>
+      <MacroCustomHelp value="False" />
+      <MacroDynamicOutputFields value="False" />
+      <MacroImage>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</MacroImage>
+      <MacroInputs />
+      <MacroOutputs />
+      <BatchMacro>
+        <OutputMode>AutoByName</OutputMode>
+        <ControlParams>
+          <ControlParam>
+            <Name>Control Parameter (20)</Name>
+            <Description>Symbol (IBM, AAPL, COKE, etc.)</Description>
+          </ControlParam>
+        </ControlParams>
+      </BatchMacro>
+      <Wiz_CustomHelp value="False" />
+      <Wiz_CustomGraphic value="False" />
+      <Wiz_ShowOutput value="True" />
+      <Wiz_OpenOutputTools>
+        <Tool ToolId="21" Selected="True" />
+      </Wiz_OpenOutputTools>
+      <Wiz_OutputMessage />
+      <Wiz_NoOutputFilesMessage />
+      <Wiz_ChainRunWizard />
+    </RuntimeProperties>
+  </Properties>
+</AlteryxDocument>
