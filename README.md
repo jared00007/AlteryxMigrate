@@ -1,4 +1,4 @@
-# AlteryxMigrate
+# yx2sql
 
 Converts Alteryx workflows (`.yxmd` / `.yxmc`) into **Snowflake SQL**, **Oracle
 SQL**, or a **Snowpark Python** script — plus a lineage diagram and a conversion
