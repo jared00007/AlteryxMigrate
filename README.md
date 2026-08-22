@@ -1,5 +1,9 @@
 # yx2sql
 
+[![CI](https://github.com/jared00007/yx2sql/actions/workflows/ci.yml/badge.svg)](https://github.com/jared00007/yx2sql/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+
 Converts Alteryx workflows (`.yxmd` / `.yxmc`) into **Snowflake SQL**, **Oracle
 SQL**, or a **Snowpark Python** script — plus a lineage diagram and a conversion
 report — **without an Alteryx license**. A `.yxmd` file is plain XML describing a
