@@ -1,4 +1,4 @@
-# AlteryxMigrate — Migration Strategy & Architecture
+# yx2sql — Migration Strategy & Architecture
 
 **Scope of this document:** `docs/TECHNICAL_OVERVIEW.md` covers how the converter
 itself works (parser, dialects, tool coverage). This document covers the layer
@@ -13,7 +13,7 @@ efforts get stuck on, which isn't the transformation logic at all.
 An Alteryx workflow is really two coupled things:
 
 1. **Transformation logic** — the tool DAG: clean, filter, join, roll up. This
-   is what AlteryxMigrate converts to SQL or Snowpark today.
+   is what yx2sql converts to SQL or Snowpark today.
 2. **Production scheduling** — Alteryx Server: cron-like schedules, run
    dependencies between workflows, run history, failure alerting, and
    credential/connection management for the data sources involved.
@@ -43,7 +43,7 @@ buy or host:
 
 - **A Task runs a single SQL statement or calls a stored procedure** on a
   schedule (cron syntax) or when triggered by a predecessor task or a stream
-  (change-data-capture on a table). A generated SQL script from AlteryxMigrate
+  (change-data-capture on a table). A generated SQL script from yx2sql
   becomes a Task body directly; a generated Snowpark script gets wrapped as a
   Python stored procedure and called from a Task the same way.
 - **Task Graphs replace Alteryx Server's dependency chains.** Tasks declare an
@@ -109,7 +109,7 @@ this with a platform team: Workspaces is an editor, RBAC is the boundary.
 
 ---
 
-## 4. Delivery mechanism: AlteryxMigrate as a self-service, low-code app
+## 4. Delivery mechanism: yx2sql as a self-service, low-code app
 
 The existing Streamlit UI (`app.py`) is already the shape this needs to be to
 scale past a central-engineering-led project: upload a `.yxmd`/`.yxmc` file,
@@ -145,7 +145,7 @@ for the license-cost case in the companion executive summary to materialize.
 .yxmd / .yxmc file
         |
         v
-AlteryxMigrate (self-service, Streamlit in Snowflake)  --> coverage report + lineage
+yx2sql (self-service, Streamlit in Snowflake)  --> coverage report + lineage
         |
         v
 Generated SQL (Snowflake/Oracle) or Snowpark Python

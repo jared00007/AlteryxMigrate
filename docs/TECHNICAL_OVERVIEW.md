@@ -1,4 +1,4 @@
-# AlteryxMigrate — Technical Overview
+# yx2sql — Technical Overview
 
 **What this is:** a converter that reads Alteryx `.yxmd`/`.yxmc` workflow files (plain
 XML) and generates equivalent, reviewable **Snowflake SQL**, **Oracle SQL**, or
@@ -407,10 +407,10 @@ A suggested workflow for using this tool on a real migration project:
 
 ```bash
 pip install lxml
-python -m alteryx_migrate.cli samples/sales_rollup.yxmd -o out
-python -m alteryx_migrate.cli /path/to/workflows -o out --dialect oracle
-python -m alteryx_migrate.cli /path/to/workflows -o out --target snowpark
-python -m alteryx_migrate.cli --list-supported
+python3 -m alteryx_migrate.cli samples/sales_rollup.yxmd -o out
+python3 -m alteryx_migrate.cli /path/to/workflows -o out --dialect oracle
+python3 -m alteryx_migrate.cli /path/to/workflows -o out --target snowpark
+python3 -m alteryx_migrate.cli --list-supported
 ```
 
 For an interactive UI (upload a file, pick a target/dialect, see the SQL/Python,

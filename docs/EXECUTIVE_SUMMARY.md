@@ -1,8 +1,8 @@
-# AlteryxMigrate — Executive Summary
+# yx2sql — Executive Summary
 
 ## What it is
 
-AlteryxMigrate reads existing Alteryx workflow files and automatically
+yx2sql reads existing Alteryx workflow files and automatically
 generates the equivalent logic as native Snowflake SQL, Oracle SQL, or a
 Python script — without needing an Alteryx license to do the conversion, and
 without a person manually rebuilding the workflow by hand.
@@ -48,7 +48,7 @@ being replaced.
 
 Snowflake — which the firm already runs heavily — has its own native
 scheduler (**Tasks**), built for exactly this: run this on a schedule, run
-this after that one finishes, alert if it fails. Pairing AlteryxMigrate's
+this after that one finishes, alert if it fails. Pairing yx2sql's
 converted output with Snowflake's own scheduler means a workflow can be fully
 retired from Alteryx once, not left half-migrated indefinitely.
 

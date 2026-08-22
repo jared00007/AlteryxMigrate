@@ -1,4 +1,4 @@
-# AlteryxMigrate — Full Rebuild Specification
+# yx2sql — Full Rebuild Specification
 
 This document contains everything needed to rebuild this project from zero,
 for handoff to another model/engineer with no access to this codebase. It is
@@ -158,7 +158,7 @@ app.py          a thin Streamlit UI over compile_workflow()/compile_workflow_sno
 
 **Package name:** `alteryx_migrate` (a Python package directory with these
 five modules plus `__init__.py`). Display/brand name in docs and UI:
-**AlteryxMigrate**.
+**yx2sql**.
 
 **The core execution model** (identical shape for both SQL and Snowpark,
 implemented twice with different output shapes — see §2.1):
@@ -3808,8 +3808,8 @@ from alteryx_migrate.emitters import SUPPORTED_KINDS
 from alteryx_migrate.parser import parse_workflow
 from alteryx_migrate.snowpark import SUPPORTED_SNOWPARK_KINDS
 
-st.set_page_config(page_title="AlteryxMigrate", layout="wide")
-st.title("AlteryxMigrate")
+st.set_page_config(page_title="yx2sql", layout="wide")
+st.title("yx2sql")
 st.caption("Alteryx workflow -> SQL / Snowpark migration tool")
 
 with st.expander("What this can and can't convert"):

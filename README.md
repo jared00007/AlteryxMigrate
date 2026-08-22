@@ -10,7 +10,7 @@ DataFrame script).
 
 ```bash
 pip install lxml
-python -m yxcompile.cli samples/sales_rollup.yxmd -o out
+python3 -m alteryx_migrate.cli samples/sales_rollup.yxmd -o out
 ```
 
 Produces:
@@ -21,8 +21,8 @@ Produces:
 Point it at a whole directory to batch-convert:
 
 ```bash
-python -m yxcompile.cli /path/to/workflows -o out
-python -m yxcompile.cli --list-supported
+python3 -m alteryx_migrate.cli /path/to/workflows -o out
+python3 -m alteryx_migrate.cli --list-supported
 ```
 
 Options:

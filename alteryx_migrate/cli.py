@@ -253,7 +253,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--dialect", default="snowflake", choices=["snowflake", "oracle", "generic"])
     parser.add_argument("--target", default="sql", choices=["sql", "snowpark"],
                         help="output format: SQL (default, --dialect applies) or a Snowpark Python "
-                             "script (proof-of-concept, Input/Select/Filter/Formula/Output only)")
+                             "script (same 25 tools as SQL)")
     parser.add_argument("--quoted", action="store_true",
                         help='emit "QuotedIdentifiers" (case-sensitive) instead of bare names')
     parser.add_argument("--list-supported", action="store_true", help="print supported tools and exit")
