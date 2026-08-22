@@ -13,8 +13,14 @@ DataFrame script).
 ## Quick start
 
 ```bash
-pip install lxml
+pip install -r requirements.txt
 python3 -m alteryx_migrate.cli samples/sales_rollup.yxmd -o out
+```
+
+Or with Docker, no Python install required:
+```
+docker build -t yx2sql .
+docker run --rm -v "$PWD/samples:/data" yx2sql /data/sales_rollup.yxmd -o /data/out
 ```
 
 Produces:
@@ -100,7 +106,7 @@ the `EMITTERS` dict; a Snowpark tool works the same way in `snowpark.py`'s
 ## Tests
 
 ```bash
-python -m pytest tests/ -q
+python3 -m pytest tests/ -q
 ```
 
 151 tests. The expression-translation cases are the ones worth reading — they
